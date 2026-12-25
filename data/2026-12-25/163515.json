@@ -1,0 +1,46 @@
+{
+  "ts": "2026-12-25T16:35:15+00:00",
+  "route": "Base\u2192Ethereum L1",
+  "bridges": {
+    "Across": {
+      "USDC": {
+        "fee_ppm": 319,
+        "eta_min": 10
+      },
+      "ETH": {
+        "fee_ppm": 344,
+        "eta_min": 2
+      }
+    },
+    "Hop": {
+      "USDC": {
+        "fee_ppm": 52,
+        "eta_min": 7
+      },
+      "ETH": {
+        "fee_ppm": 237,
+        "eta_min": 24
+      }
+    },
+    "Meson": {
+      "USDC": {
+        "fee_ppm": 378,
+        "eta_min": 21
+      },
+      "ETH": {
+        "fee_ppm": 104,
+        "eta_min": 7
+      }
+    },
+    "Orbiter": {
+      "USDC": {
+        "fee_ppm": 278,
+        "eta_min": 22
+      },
+      "ETH": {
+        "fee_ppm": 237,
+        "eta_min": 25
+      }
+    }
+  }
+}
